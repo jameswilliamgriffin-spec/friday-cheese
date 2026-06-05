@@ -363,11 +363,12 @@ h3 {
   animation: visualFloat 7s ease-in-out infinite;
 }
 
-.hero-visual img {
+.hero-visual video {
   width: 100%;
   aspect-ratio: 4 / 4.35;
   object-fit: cover;
   border-radius: 26px;
+  background: #fff;
 }
 
 .hero-visual-glass {
